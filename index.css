@@ -1,0 +1,59 @@
+.color{
+    background-color:aliceblue;
+}
+
+
+.head{
+color:antiquewhite;
+background-color: navy;
+text-align: center;
+padding:15px 15px 15px 15px;
+margin:0;
+    }
+    .para{
+       
+        text-align: center;
+        background-color: aliceblue;
+    }
+    .menu{
+        color:navy;
+    }
+    a{
+        color:navy;
+        margin-left: 5px;
+        text-decoration: none;
+        
+    }
+   .anchor{
+    text-align: center;
+   }
+   .college{
+    color:red;
+   }
+   .date{
+    color:red;
+   }
+   .high{
+    color: red;
+   }
+   .bg{
+    background-color: white;
+   }
+.imp{
+    color: red;
+}
+.day{
+    color:red;
+}
+.contact{
+    color:red;
+}
+.p1{
+    text-align: center;
+}
+.p2{
+    text-align: center;
+}
+.ul{
+    text-align: center;
+}
